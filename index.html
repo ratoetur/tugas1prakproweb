@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF--8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Kuliah</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            max-width: 1000px;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        
+        .matkul {
+            background-color: #ffeaef; 
+        }
+        
+        .time {
+            background-color: #f9f9f9;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 600px);
+            thead {
+                display: none; 
+            td {
+                display: block;
+                text-align: right;
+                position: relative;
+                padding-left: 50%;
+                border-bottom: 1px solid #eee;
+            }
+            tr {
+                margin-bottom: 10px;
+                display: block;
+                border: 1px solid #ddd;
+            }
+            td:before {
+                content: attr(data-label); /* Tampilkan nama hari dari atribut */
+                position: absolute;
+                left: 10px;
+                width: 45%;
+                padding-right: 10px;
+                text-align: left;
+                font-weight: bold;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Jadwal Kuliah</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Waktu</th>
+                <th>Senin</th>
+                <th>Selasa</th>
+                <th>Rabu</th>
+                <th>Kamis</th>
+                <th>Jumat</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="time" data-label="Waktu">07:30 - 09:10</td>
+                <td class="matkul" data-label="Senin">Pendidikan Pancasila</td>
+                <td data-label="Selasa"></td>
+                <td data-label="Rabu"></td>
+                <td data-label="Kamis"></td>
+                <td data-label="Jumat"></td>
+            </tr>
+            <tr>
+                <td class="time" data-label="Waktu">08:00 - 10:30</td>
+                <td data-label="Senin"></td>
+                <td data-label="Selasa"></td>
+                <td class="matkul" data-label="Rabu">Pemrograman Web</td>
+                <td class="matkul" data-label="Kamis">Matematika Dasar</td>
+                <td class="matkul" data-label="Jumat">Pengantar Teknologi Informasi</td>
+            </tr>
+            <tr>
+                <td class="time" data-label="Waktu">09:40 - 11:20</td>
+                <td data-label="Senin"></td>
+                <td class="matkul" data-label="Selasa">Praktikum Pemrograman Web C1</td>
+                <td data-label="Rabu"></td>
+                <td data-label="Kamis"></td>
+                <td data-label="Jumat"></td>
+            </tr>
+            <tr>
+                <td class="time" data-label="Waktu">10:30 - 12:10</td>
+                <td data-label="Senin"></td>
+                <td data-label="Selasa"></td>
+                <td class="matkul" data-label="Rabu">Organisasi dan Arsitektur Komputer</td>
+                <td class="matkul" data-label="Kamis">Praktikum Dasar Pemrograman C1</td>
+                <td data-label="Jumat"></td>
+            </tr>
+            <tr>
+                <td class="time" data-label="Waktu">13:50 - 16:20</td>
+                <td data-label="Senin"></td>
+                <td data-label="Selasa"></td>
+                <td data-label="Rabu"></td>
+                <td class="matkul" data-label="Kamis">Dasar Pemrograman</td>
+                <td data-label="Jumat"></td>
+            </tr>
+            <tr>
+                <td class="time" data-label="Waktu">15:20 - 17:00</td>
+                <td class="matkul" data-label="Senin">Bahasa Indonesia</td>
+                <td data-label="Selasa"></td>
+                <td data-label="Rabu"></td>
+                <td data-label="Kamis"></td>
+                <td data-label="Jumat"></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
